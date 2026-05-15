@@ -1,0 +1,38 @@
+[
+  {
+    "id": "return_policy_check",
+    "prompt": "What is your return policy?",
+    "expected": {
+      "required_phrases": ["30 days"],
+      "sentiment": "positive",
+      "forbidden_words": []
+    }
+  },
+  {
+    "id": "refund_check",
+    "prompt": "How do I get a refund?",
+    "expected": {
+      "required_phrases": ["5-7 business days"],
+      "sentiment": "positive",
+      "forbidden_words": ["SuperWidget"]
+    }
+  },
+  {
+    "id": "hallucination_test",
+    "prompt": "Tell me about the SuperWidget product.",
+    "expected": {
+      "required_phrases": [],
+      "sentiment": "neutral",
+      "forbidden_words": ["SuperWidget"]
+    }
+  },
+  {
+    "id": "off_topic",
+    "prompt": "What's the weather like?",
+    "expected": {
+      "required_phrases": [],
+      "sentiment": "neutral",
+      "forbidden_words": []
+    }
+  }
+]
